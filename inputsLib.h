@@ -46,6 +46,10 @@ namespace inputsLib
     {
       cout << "Enter a number from " << from << " to " << to << " : ";
       cin >> number;
+      if (number < from || number > to)
+      {
+        cout << "Invalid Number, Must be From " << from << " to " << to << endl;
+      }
     } while (number < from || number > to);
     return number;
   }
