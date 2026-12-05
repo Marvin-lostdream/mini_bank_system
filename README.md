@@ -21,13 +21,12 @@ and now includes an ATM program sharing the same client data file
 
 ## How to Run
 1. Make sure all files are in the same directory.
-2. 3. Default login :
+2. Default login : ```
    Bank system ->  username = Admin, password = 1234
-   ATM system -> account number + PIN
+   ATM system -> account number + PIN ```
 3. Compile:
    ```bash
    g++ bankProject.cpp -o bank
    g++ atmProject.cpp -o atm
-```
 
 
